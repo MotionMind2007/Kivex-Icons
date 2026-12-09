@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/kivex.svg" alt="Kivex Logo" width="150"/>
+  <img src="assets/kivex.svg" alt="Kivex Logo" width="120" height="120"/>
 </p>
 
 # Kivex Icons

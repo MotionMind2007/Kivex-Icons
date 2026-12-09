@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/kivex-logo.png" alt="Kivex Logo" width="150"/>
+  <img src="assets/kivex.svg" alt="Kivex Logo" width="150"/>
 </p>
 
 # Kivex Icons
 
-Kivex (Kinetic Vector Exchange) Icons is a powerful, open-source **Multi-platform** icon library. It provides a production-ready ecosystem of **300+ lightweight, pixel-perfect, and dynamic SVG icons** engineered to work seamlessly across modern **Web, Mobile, and Desktop** frameworks.
+**Kivex (Kinetic Vector Exchange) Icons** is a lightweight, pixel-perfect and customizable icon library built for every platform under **Motion Mind X**. Designed for crisp scaling, clean SVG output, and multi-framework consistency across **Web, Desktop, and Mobile**.
 
 ## Packages
 

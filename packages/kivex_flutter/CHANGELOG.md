@@ -2,6 +2,10 @@
 
 ## All notable changes to this project will be documented in this file.
 
+## 1.6.0
+- Added 161 new icons.
+- Total icon count increased from 447 to 608
+
 ## 1.5.0
 - Added 138 new icons.
 - Total icon count increased from 309 to 447

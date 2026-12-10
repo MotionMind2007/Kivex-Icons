@@ -1640,6 +1640,22 @@
             "clock"
         ]
     },
+    "circle-pause": {
+        "version": "1.4.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "pause"
+        ]
+    },
+    "circle-stop": {
+        "version": "1.4.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "stop"
+        ]
+    },
     "circle-user": {
         "version": "1.4.0",
         "author": "MD. Saiful Alom Siam",
@@ -1999,14 +2015,6 @@
             "nut"
         ]
     },
-    "pause-circle": {
-        "version": "1.4.0",
-        "author": "MD. Saiful Alom Siam",
-        "tags": [
-            "pause",
-            "circle"
-        ]
-    },
     "pause-square": {
         "version": "1.4.0",
         "author": "MD. Saiful Alom Siam",
@@ -2236,14 +2244,6 @@
         "tags": [
             "square",
             "user"
-        ]
-    },
-    "stop-circle": {
-        "version": "1.4.0",
-        "author": "MD. Saiful Alom Siam",
-        "tags": [
-            "stop",
-            "circle"
         ]
     },
     "table-properties": {
@@ -3226,6 +3226,14 @@
             "request"
         ]
     },
+    "hard-drive": {
+        "version": "1.5.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "hard",
+            "drive"
+        ]
+    },
     "headphones": {
         "version": "1.5.0",
         "author": "MD. Saiful Alom Siam",
@@ -3494,6 +3502,1246 @@
         "tags": [
             "window",
             "restore"
+        ]
+    },
+    "anchor": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "anchor"
+        ]
+    },
+    "anvil": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "anvil"
+        ]
+    },
+    "arrow-right": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "arrow",
+            "right"
+        ]
+    },
+    "atom": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "atom"
+        ]
+    },
+    "axe": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "axe"
+        ]
+    },
+    "backpack": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "backpack"
+        ]
+    },
+    "badge": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "badge"
+        ]
+    },
+    "banana": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "banana"
+        ]
+    },
+    "barcode": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "barcode"
+        ]
+    },
+    "beaker": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "beaker"
+        ]
+    },
+    "bean-off": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "bean",
+            "off"
+        ]
+    },
+    "bean": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "bean"
+        ]
+    },
+    "beer": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "beer"
+        ]
+    },
+    "binoculars": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "binoculars"
+        ]
+    },
+    "bird": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "bird"
+        ]
+    },
+    "blend": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "blend"
+        ]
+    },
+    "bomb": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "bomb"
+        ]
+    },
+    "book-bookmark": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "book",
+            "bookmark"
+        ]
+    },
+    "book-copy": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "book",
+            "copy"
+        ]
+    },
+    "book-open-check": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "book",
+            "open",
+            "check"
+        ]
+    },
+    "book-open-text": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "book",
+            "open",
+            "text"
+        ]
+    },
+    "book-open": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "book",
+            "open"
+        ]
+    },
+    "book-up": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "book",
+            "up"
+        ]
+    },
+    "book": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "book"
+        ]
+    },
+    "boom-box": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "boom",
+            "box"
+        ]
+    },
+    "bot-off": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "bot",
+            "off"
+        ]
+    },
+    "bot": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "bot"
+        ]
+    },
+    "brain-cog": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "brain",
+            "cog"
+        ]
+    },
+    "brick-wall": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "brick",
+            "wall"
+        ]
+    },
+    "bug-off": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "bug",
+            "off"
+        ]
+    },
+    "bug-play": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "bug",
+            "play"
+        ]
+    },
+    "bug": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "bug"
+        ]
+    },
+    "building": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "building"
+        ]
+    },
+    "cable": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cable"
+        ]
+    },
+    "cake-slice": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cake",
+            "slice"
+        ]
+    },
+    "calculator-2": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "calculator"
+        ]
+    },
+    "calculator": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "calculator"
+        ]
+    },
+    "calendar-range": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "calendar",
+            "range"
+        ]
+    },
+    "calendar-search": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "calendar",
+            "search"
+        ]
+    },
+    "candy": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "candy"
+        ]
+    },
+    "cannabis": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cannabis"
+        ]
+    },
+    "captions-off": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "captions",
+            "off"
+        ]
+    },
+    "captions": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "captions"
+        ]
+    },
+    "car-front": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "car",
+            "front"
+        ]
+    },
+    "car-taxi-front": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "car",
+            "taxi",
+            "front"
+        ]
+    },
+    "caravan": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "caravan"
+        ]
+    },
+    "carrot": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "carrot"
+        ]
+    },
+    "cassette-tape": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cassette",
+            "tape"
+        ]
+    },
+    "castle": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "castle"
+        ]
+    },
+    "cat": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cat"
+        ]
+    },
+    "cctv-off": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cctv",
+            "off"
+        ]
+    },
+    "cctv": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cctv"
+        ]
+    },
+    "chart-candlestick": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "chart",
+            "candlestick"
+        ]
+    },
+    "chart-gantt": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "chart",
+            "gantt"
+        ]
+    },
+    "chart-network": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "chart",
+            "network"
+        ]
+    },
+    "chart-quadrant": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "chart",
+            "quadrant"
+        ]
+    },
+    "chart-scatter": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "chart",
+            "scatter"
+        ]
+    },
+    "chart-spline": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "chart",
+            "spline"
+        ]
+    },
+    "chef-hat": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "chef",
+            "hat"
+        ]
+    },
+    "cherry": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cherry"
+        ]
+    },
+    "cigarette-off": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cigarette",
+            "off"
+        ]
+    },
+    "cigarette": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cigarette"
+        ]
+    },
+    "circle-dollar-sign": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "dollar",
+            "sign"
+        ]
+    },
+    "circle-dot-dashed": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "dot",
+            "dashed"
+        ]
+    },
+    "circle-dot": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "dot"
+        ]
+    },
+    "circle-equal": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "equal"
+        ]
+    },
+    "circle-fading-arrow-up": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "fading",
+            "arrow",
+            "up"
+        ]
+    },
+    "circle-fading-plus": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "fading",
+            "plus"
+        ]
+    },
+    "circle-gauge": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "gauge"
+        ]
+    },
+    "circle-letter-c": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "letter"
+        ]
+    },
+    "circle-letter-p-off": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "letter",
+            "off"
+        ]
+    },
+    "circle-letter-p": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "letter"
+        ]
+    },
+    "circle-minus": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "minus"
+        ]
+    },
+    "circle-percent": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "percent"
+        ]
+    },
+    "circle-pile": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "pile"
+        ]
+    },
+    "circle-play": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "play"
+        ]
+    },
+    "circle-plus": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "plus"
+        ]
+    },
+    "circle-power": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "power"
+        ]
+    },
+    "circle-question-mark": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "question",
+            "mark"
+        ]
+    },
+    "circle-slash-2": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "slash"
+        ]
+    },
+    "circle-slash": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle",
+            "slash"
+        ]
+    },
+    "circle": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "circle"
+        ]
+    },
+    "citrus": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "citrus"
+        ]
+    },
+    "clipboard-copy": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "clipboard",
+            "copy"
+        ]
+    },
+    "clipboard-paste": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "clipboard",
+            "paste"
+        ]
+    },
+    "clipboard-pen-line": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "clipboard",
+            "pen",
+            "line"
+        ]
+    },
+    "clipboard-pen": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "clipboard",
+            "pen"
+        ]
+    },
+    "clipboard-type": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "clipboard",
+            "type"
+        ]
+    },
+    "cloud-cog": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cloud",
+            "cog"
+        ]
+    },
+    "cloud-download": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cloud",
+            "download"
+        ]
+    },
+    "cloud-drizzle": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cloud",
+            "drizzle"
+        ]
+    },
+    "cloud-fog": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cloud",
+            "fog"
+        ]
+    },
+    "cloud-moon-rain": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cloud",
+            "moon",
+            "rain"
+        ]
+    },
+    "cloud-sun-rain": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cloud",
+            "sun",
+            "rain"
+        ]
+    },
+    "clover": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "clover"
+        ]
+    },
+    "club": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "club"
+        ]
+    },
+    "coffee-bean": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "coffee",
+            "bean"
+        ]
+    },
+    "combine": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "combine"
+        ]
+    },
+    "computer": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "computer"
+        ]
+    },
+    "concierge-bell": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "concierge",
+            "bell"
+        ]
+    },
+    "cone": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cone"
+        ]
+    },
+    "construction": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "construction"
+        ]
+    },
+    "contact-round": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "contact",
+            "round"
+        ]
+    },
+    "contact": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "contact"
+        ]
+    },
+    "cookie": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cookie"
+        ]
+    },
+    "cooking-pot": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cooking",
+            "pot"
+        ]
+    },
+    "copy-minus": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "copy",
+            "minus"
+        ]
+    },
+    "copy-plus": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "copy",
+            "plus"
+        ]
+    },
+    "copy-slash": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "copy",
+            "slash"
+        ]
+    },
+    "corner-down-left": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "corner",
+            "down",
+            "left"
+        ]
+    },
+    "corner-down-right": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "corner",
+            "down",
+            "right"
+        ]
+    },
+    "corner-left-down": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "corner",
+            "left",
+            "down"
+        ]
+    },
+    "corner-left-up": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "corner",
+            "left",
+            "up"
+        ]
+    },
+    "corner-right-down": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "corner",
+            "right",
+            "down"
+        ]
+    },
+    "corner-right-up": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "corner",
+            "right",
+            "up"
+        ]
+    },
+    "corner-up-left": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "corner",
+            "up",
+            "left"
+        ]
+    },
+    "corner-up-right": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "corner",
+            "up",
+            "right"
+        ]
+    },
+    "cpu-2": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cpu"
+        ]
+    },
+    "creative-commons": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "creative",
+            "commons"
+        ]
+    },
+    "croissant": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "croissant"
+        ]
+    },
+    "crosshair": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "crosshair"
+        ]
+    },
+    "crown-3": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "crown"
+        ]
+    },
+    "cuboid": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cuboid"
+        ]
+    },
+    "currency": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "currency"
+        ]
+    },
+    "cylinder": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "cylinder"
+        ]
+    },
+    "dam": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "dam"
+        ]
+    },
+    "database-search": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "database",
+            "search"
+        ]
+    },
+    "delete": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "delete"
+        ]
+    },
+    "dessert": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "dessert"
+        ]
+    },
+    "diameter": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "diameter"
+        ]
+    },
+    "diamond-minus": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "diamond",
+            "minus"
+        ]
+    },
+    "diamond-percent": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "diamond",
+            "percent"
+        ]
+    },
+    "diamond-plus": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "diamond",
+            "plus"
+        ]
+    },
+    "diamond": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "diamond"
+        ]
+    },
+    "diff": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "diff"
+        ]
+    },
+    "disc": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "disc"
+        ]
+    },
+    "dna": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "dna"
+        ]
+    },
+    "drafting-compass": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "drafting",
+            "compass"
+        ]
+    },
+    "flame": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "flame"
+        ]
+    },
+    "flask-conical-off": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "flask",
+            "conical",
+            "off"
+        ]
+    },
+    "flask-conical": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "flask",
+            "conical"
+        ]
+    },
+    "graduation-cap": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "graduation",
+            "cap"
+        ]
+    },
+    "hotel": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "hotel"
+        ]
+    },
+    "leaf": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "leaf"
+        ]
+    },
+    "monitor-pc": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "monitor",
+            "pc"
+        ]
+    },
+    "party-popper": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "party",
+            "popper"
+        ]
+    },
+    "pc-case": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "pc",
+            "case"
+        ]
+    },
+    "sigma": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "sigma"
+        ]
+    },
+    "siren-off": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "siren",
+            "off"
+        ]
+    },
+    "siren": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "siren"
+        ]
+    },
+    "square-chart-gantt": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "square",
+            "chart",
+            "gantt"
+        ]
+    },
+    "square-code": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "square",
+            "code"
+        ]
+    },
+    "square-sigma": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "square",
+            "sigma"
+        ]
+    },
+    "square-terminal": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "square",
+            "terminal"
+        ]
+    },
+    "test-tube-diagonal": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "test",
+            "tube",
+            "diagonal"
+        ]
+    },
+    "test-tube": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "test",
+            "tube"
+        ]
+    },
+    "timer-off": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "timer",
+            "off"
+        ]
+    },
+    "timer-reset": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "timer",
+            "reset"
+        ]
+    },
+    "timer": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "timer"
+        ]
+    },
+    "trophy": {
+        "version": "1.6.0",
+        "author": "MD. Saiful Alom Siam",
+        "tags": [
+            "trophy"
         ]
     }
 }

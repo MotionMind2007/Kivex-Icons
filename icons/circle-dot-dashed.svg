@@ -1,0 +1,14 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21.81 10.05a10 10 0 0 1 0 3.9m-1.5-7.5a10 10 0 0 0-2.75-2.77m-3.6-1.49a10 10 0 0 0-3.91 0m-3.6 1.5q-1.66 1.1-2.77 2.75m-1.49 3.6a10 10 0 0 0 0 3.91m1.5 3.6a10 10 0 0 0 2.75 2.77m3.6 1.49a10 10 0 0 0 3.91 0m3.6-1.5a10 10 0 0 0 2.77-2.75" />
+  <circle cx="12" cy="12" r="1" />
+</svg>

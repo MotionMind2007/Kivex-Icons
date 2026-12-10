@@ -10,7 +10,7 @@
   stroke-linejoin="round"
 >
   <rect width="16" height="20" x="4" y="2" rx="2" />
-  <path d="M12.01 6H12" />
-  <path d="M12.01 14H12" />
+  <path d="M12.01 6z" />
+  <path d="M12.01 14z" />
   <circle cx="12" cy="14" r="4" />
 </svg>

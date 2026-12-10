@@ -1,0 +1,34 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <g clip-path="url(#a)">
+    <ellipse
+      cx="12.18"
+      cy="12.18"
+      rx="5.98"
+      ry="11.25"
+      transform="rotate(-45 12.18 12.18)"
+    />
+    <ellipse
+      cx="5.98"
+      cy="11.25"
+      rx="5.98"
+      ry="11.25"
+      transform="rotate(45 1.98 33.64)scale(-1 1)"
+    />
+    <circle cx="12" cy="12" r="1" />
+  </g>
+  <defs>
+    <clipPath id="a">
+      <rect width="24" height="24" />
+    </clipPath>
+  </defs>
+</svg>

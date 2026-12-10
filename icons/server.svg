@@ -11,6 +11,6 @@
 >
   <rect width="20" height="8" x="2" y="2" rx="2" />
   <rect width="20" height="8" x="2" y="14" rx="2" />
-  <path d="M6.01 6H6" />
-  <path d="M6.01 18H6" />
+  <path d="M6.01 6z" />
+  <path d="M6.01 18z" />
 </svg>

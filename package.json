@@ -4,7 +4,8 @@
   "description": "The official monorepo for Kivex Ecosystem - a lightweight, pixel-perfect, and dynamic SVG icon library for JavaScript and modern frameworks.",
   "main": "index.js",
   "scripts": {
-    "polished-svg": "tsx scripts/process-svg.ts",
+    "icons:polished-svg": "tsx scripts/process-svg.ts",
+    "icons:copy": "python scripts/copy-icons.py",
 
     "gen:core": "pnpm --filter kivex-icons generate",
     "gen:react": "pnpm --filter kivex-react generate",

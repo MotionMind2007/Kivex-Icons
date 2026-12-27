@@ -39,7 +39,7 @@ def main():
         if entry.is_file() and entry.suffix.lower() == ".svg"
     )
 
-    # কপি শুরু করার আগেই ডুপ্লিকেট চেক
+    
     duplicates = [
         entry.name
         for entry in svg_files

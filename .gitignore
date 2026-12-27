@@ -1,3 +1,5 @@
+*.env
+
 node_modules
 playground/IconPreviewer
-scripts/meta-generator.py
+icons-audit-report.json

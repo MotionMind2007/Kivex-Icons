@@ -9,7 +9,7 @@
   stroke-linecap="round"
   stroke-linejoin="round"
 >
-  <path d="M12 15a6 6 0 0 1-6-6V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6a6 6 0 0 1-6 6Z" />
+  <path d="M12 15a6 6 0 0 1-6-6V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6a6 6 0 0 1-6 6" />
   <path d="M18 4h1.5a2.5 2.5 0 0 1 0 5H18" />
   <path d="M6 4H4.5a2.5 2.5 0 0 0 0 5H6" />
   <path d="M4 22h16" />

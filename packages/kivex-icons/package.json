@@ -1,6 +1,6 @@
 {
   "name": "kivex-icons",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "A pixel-perfect open-source SVG icon library for JavaScript.",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -49,5 +49,5 @@
   "bugs": {
     "url": "https://github.com/MotionMind2007/Kivex/issues"
   },
-  "homepage": "https://github.com/MotionMind2007/Kivex#readme"
+  "homepage": "https://kivexicons.motionmindx.com"
 }

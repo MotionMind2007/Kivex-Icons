@@ -1,6 +1,6 @@
 {
   "name": "kivex-svelte",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "The official Svelte component library for Kivex Icons.",
   "type": "module",
   "main": "./dist/index.js",

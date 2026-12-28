@@ -179,9 +179,9 @@ var Anvil = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5.36 21h13.28c.2 0 .36-.16.36-.36 0-2.01-1.63-3.64-3.64-3.64H8.64C6.63 17 5 18.63 5 20.64c0 .2.16.36.36.36Z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.71 12h6.67C18.58 12 22 8.59 22 4.38a.4.4 0 0 0-.38-.38H8a1 1 0 0 0-1 1v6.29c0 .39.32.71.71.71Z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.17 10A4.17 4.17 0 0 1 2 5.83c0-.46.37-.83.83-.83H6a1 1 0 0 1 1 1v3.17c0 .46-.37.83-.83.83Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5.36 21h13.28c.2 0 .36-.16.36-.36A3.64 3.64 0 0 0 15.36 17H8.64A3.64 3.64 0 0 0 5 20.64c0 .2.16.36.36.36" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.71 12h6.67C18.58 12 22 8.59 22 4.38a.4.4 0 0 0-.38-.38H8a1 1 0 0 0-1 1v6.29c0 .39.32.71.71.71" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.17 10A4.17 4.17 0 0 1 2 5.83c0-.46.37-.83.83-.83H6a1 1 0 0 1 1 1v3.17c0 .46-.37.83-.83.83" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 12v5" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M15 12v5" })
         ]
@@ -626,7 +626,7 @@ var Axe = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21.96 6.7a15 15 0 0 1-5.34 7.24l-.77-2a4 4 0 0 0-1.38-1.8L9.27 6.3c-.38-.28-.45-.83-.15-1.23l2.13-2.9c.3-.4.84-.5 1.22-.23l5.2 3.82q.95.7 2.14.78l2.14.14q.02 0 .01.02Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21.96 6.7a15 15 0 0 1-5.34 7.24l-.77-2a4 4 0 0 0-1.38-1.8L9.27 6.3a.87.87 0 0 1-.15-1.23l2.13-2.9c.3-.4.84-.5 1.22-.23l5.2 3.82q.95.7 2.14.78l2.14.14q.02 0 .01.02" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14.55 10.37 7.61 19.8c-.77 1.05-2.1 1.36-3 .7-.89-.65-.99-2.02-.22-3.07L11.33 8" })
         ]
       }
@@ -650,7 +650,7 @@ var Backpack = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 22h12a2 2 0 0 0 2-2v-9a5 5 0 0 0-5-5H9a5 5 0 0 0-5 5v9c0 1.1.9 2 2 2Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 22h12a2 2 0 0 0 2-2v-9a5 5 0 0 0-5-5H9a5 5 0 0 0-5 5v9c0 1.1.9 2 2 2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16 22v-6a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 10h6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 18h8" }),
@@ -676,7 +676,7 @@ var Badge = react.forwardRef(
         color,
         strokeWidth,
         ...props,
-        children: /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m8.54 4.13-.97.02a3.5 3.5 0 0 0-3.42 3.42l-.02.97a.5.5 0 0 1-.14.34l-.67.7a3.5 3.5 0 0 0 0 4.84l.67.7a.5.5 0 0 1 .14.34l.02.97a3.5 3.5 0 0 0 3.42 3.42l.97.02a.5.5 0 0 1 .34.14l.7.67a3.5 3.5 0 0 0 4.84 0l.7-.67a.5.5 0 0 1 .34-.14l.97-.02a3.5 3.5 0 0 0 3.42-3.42l.02-.97a.5.5 0 0 1 .14-.34l.67-.7a3.5 3.5 0 0 0 0-4.84l-.67-.7a.5.5 0 0 1-.14-.34l-.02-.97a3.5 3.5 0 0 0-3.42-3.42l-.97-.02a.5.5 0 0 1-.34-.14l-.7-.67a3.5 3.5 0 0 0-4.84 0l-.7.67a.5.5 0 0 1-.34.14Z" })
+        children: /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m8.54 4.13-.97.02a3.5 3.5 0 0 0-3.42 3.42l-.02.97a.5.5 0 0 1-.14.34l-.67.7a3.5 3.5 0 0 0 0 4.84l.67.7a.5.5 0 0 1 .14.34l.02.97a3.5 3.5 0 0 0 3.42 3.42l.97.02a.5.5 0 0 1 .34.14l.7.67a3.5 3.5 0 0 0 4.84 0l.7-.67a.5.5 0 0 1 .34-.14l.97-.02a3.5 3.5 0 0 0 3.42-3.42l.02-.97a.5.5 0 0 1 .14-.34l.67-.7a3.5 3.5 0 0 0 0-4.84l-.67-.7a.5.5 0 0 1-.14-.34l-.02-.97a3.5 3.5 0 0 0-3.42-3.42l-.97-.02a.5.5 0 0 1-.34-.14l-.7-.67a3.5 3.5 0 0 0-4.84 0l-.7.67a.5.5 0 0 1-.34.14" })
       }
     );
   }
@@ -697,7 +697,7 @@ var Banana = react.forwardRef(
         color,
         strokeWidth,
         ...props,
-        children: /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M11.74 21.58c-1.38.26-4.27-.21-6.17-.7-.92-.24-1.4-1.16-1.2-2.08.17-.81.81-1.44 1.62-1.59C13.84 15.76 14.5 14.17 15.5 5V2.5c0-.28.22-.5.5-.5h2.5c.28 0 .5.22.5.5v2.33c.4.76 1.5 1.74 1.7 2.87.66 3.65-.23 7.6-2.58 10.47-1.44 1.75-3.3 2.83-6.38 3.41Z" })
+        children: /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M11.74 21.58c-1.38.26-4.27-.21-6.17-.7-.92-.24-1.4-1.16-1.2-2.08.17-.81.81-1.44 1.62-1.59C13.84 15.76 14.5 14.17 15.5 5V2.5c0-.28.22-.5.5-.5h2.5c.28 0 .5.22.5.5v2.33c.4.76 1.5 1.74 1.7 2.87.66 3.65-.23 7.6-2.58 10.47-1.44 1.75-3.3 2.83-6.38 3.41" })
       }
     );
   }
@@ -904,8 +904,7 @@ var BatteryWarning = react.forwardRef(
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 6H4a2 2 0 0 0-2 2v8c0 1.1.9 2 2 2h2m8-12h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M22 10v4" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 7v6" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10.01 17z" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 7v6" })
         ]
       }
     );
@@ -1004,7 +1003,7 @@ var Bean = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m19.2 9.48-2.57-.68a2 2 0 0 1-1.42-1.43l-.65-2.53a1 1 0 0 0-.25-.42 6.24 6.24 0 0 0-8.83 0l-.53.53a7 7 0 0 0 0 9.9l4.24 4.24a7 7 0 0 0 9.9 0l.53-.53a6.25 6.25 0 0 0 0-8.84 1 1 0 0 0-.42-.24Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m19.2 9.48-2.57-.68a2 2 0 0 1-1.42-1.43l-.65-2.53a1 1 0 0 0-.25-.42 6.24 6.24 0 0 0-8.83 0l-.53.53a7 7 0 0 0 0 9.9l4.24 4.24a7 7 0 0 0 9.9 0l.53-.53a6.25 6.25 0 0 0 0-8.84 1 1 0 0 0-.42-.24" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M18.46 10A4 4 0 1 1 14 4.13" })
         ]
       }
@@ -1029,7 +1028,7 @@ var Beer = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17 8v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m14.95 7.43.39.14A2 2 0 0 0 18 5.64V5.2c0-1.25-1.1-2.21-2.3-2.02l-1.3.2c-.57.1-1.15-.07-1.6-.45l-.51-.44a2 2 0 0 0-2.58 0l-.51.44c-.45.38-1.03.55-1.6.46l-1.3-.2c-1.2-.2-2.3.76-2.3 2v.46a2 2 0 0 0 2.66 1.93l.4-.14c.6-.22 1.27-.18 1.85.1 1.33.63 2.85.63 4.18 0a2.4 2.4 0 0 1 1.86-.1Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m14.95 7.43.39.14A2 2 0 0 0 18 5.64V5.2c0-1.25-1.1-2.21-2.3-2.02l-1.3.2c-.57.1-1.15-.07-1.6-.45l-.51-.44a2 2 0 0 0-2.58 0l-.51.44a2 2 0 0 1-1.6.46l-1.3-.2a2 2 0 0 0-2.3 2v.46a2 2 0 0 0 2.66 1.93l.4-.14c.6-.22 1.27-.18 1.85.1 1.33.63 2.85.63 4.18 0a2.4 2.4 0 0 1 1.86-.1Z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17 11h1a3 3 0 1 1 0 6h-1z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 12v5" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M13 12v5" })
@@ -1131,9 +1130,9 @@ var Binoculars = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m3.6 11.91-1.2 1.55a2 2 0 0 0-.4 1.22V19c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V8a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v2.7a2 2 0 0 1-.4 1.21Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m3.6 11.91-1.2 1.55a2 2 0 0 0-.4 1.22V19c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V8a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v2.7a2 2 0 0 1-.4 1.21" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 16h20" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m20.4 11.91 1.2 1.55a2 2 0 0 1 .4 1.22V19a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2.7a2 2 0 0 0 .4 1.21Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m20.4 11.91 1.2 1.55a2 2 0 0 1 .4 1.22V19a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2.7a2 2 0 0 0 .4 1.21" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 10h4" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 7V5a2 2 0 1 0-4 0v2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M19 7V5a2 2 0 1 0-4 0v2" })
@@ -1313,8 +1312,7 @@ var BluetoothSearching = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 12V2.12q.02-.08.09-.03l4.87 4.87q.03.04 0 .08zm0 0v9.88q.02.08.09.03l4.87-4.87a.05.05 0 0 0 0-.08zm0 0L7 7m5 5-5 5" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21 9a5 5 0 0 1 0 6" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M18 12.01z" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21 9a5 5 0 0 1 0 6" })
         ]
       }
     );
@@ -1458,7 +1456,7 @@ var BookOpenCheck = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M22 16v1.15c0 1.12-.9 2.03-2 2.03h-2.05c-1.92 0-3.8.57-5.4 1.65a1 1 0 0 1-1.1 0 9.7 9.7 0 0 0-5.4-1.65H4c-1.1 0-2-.9-2-2.03V5.02C2 3.91 2.9 3 4 3h2.05c1.92 0 3.8.58 5.4 1.66.34.22.76.22 1.1 0A9.7 9.7 0 0 1 17.94 3H20c1.1 0 2 .9 2 2.02v1.04" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M22 16v1.15c0 1.12-.9 2.03-2 2.03h-2.05c-1.92 0-3.8.57-5.4 1.65a1 1 0 0 1-1.1 0 9.7 9.7 0 0 0-5.4-1.65H4c-1.1 0-2-.9-2-2.03V5.02C2 3.91 2.9 3 4 3h2.05c1.92 0 3.8.58 5.4 1.66a1 1 0 0 0 1.1 0A9.7 9.7 0 0 1 17.94 3H20c1.1 0 2 .9 2 2.02v1.04" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 5v15" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m16 12.08 2.46 1.97q.04.03.07 0L22 10.08" })
         ]
@@ -1483,7 +1481,7 @@ var BookOpenText = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.95 19.18H20c1.1 0 2-.9 2-2.03V5.02C22 3.91 21.1 3 20 3h-2.05c-1.92 0-3.8.58-5.4 1.66a1 1 0 0 1-1.1 0A9.7 9.7 0 0 0 6.06 3H4c-1.1 0-2 .9-2 2.02v12.13c0 1.12.9 2.03 2 2.03h2.05c1.92 0 3.8.57 5.4 1.65.34.23.76.23 1.1 0a9.7 9.7 0 0 1 5.4-1.65Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.95 19.18H20c1.1 0 2-.9 2-2.03V5.02C22 3.91 21.1 3 20 3h-2.05c-1.92 0-3.8.58-5.4 1.66a1 1 0 0 1-1.1 0A9.7 9.7 0 0 0 6.06 3H4c-1.1 0-2 .9-2 2.02v12.13c0 1.12.9 2.03 2 2.03h2.05c1.92 0 3.8.57 5.4 1.65.34.23.76.23 1.1 0a9.7 9.7 0 0 1 5.4-1.65" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 5v15" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 9h2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16 9h2" }),
@@ -1511,7 +1509,7 @@ var BookOpen = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.95 19.18H20c1.1 0 2-.9 2-2.03V5.02C22 3.91 21.1 3 20 3h-2.05c-1.92 0-3.8.58-5.4 1.66a1 1 0 0 1-1.1 0A9.7 9.7 0 0 0 6.06 3H4c-1.1 0-2 .9-2 2.02v12.13c0 1.12.9 2.03 2 2.03h2.05c1.92 0 3.8.57 5.4 1.65.34.23.76.23 1.1 0a9.7 9.7 0 0 1 5.4-1.65Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.95 19.18H20c1.1 0 2-.9 2-2.03V5.02C22 3.91 21.1 3 20 3h-2.05c-1.92 0-3.8.58-5.4 1.66a1 1 0 0 1-1.1 0A9.7 9.7 0 0 0 6.06 3H4c-1.1 0-2 .9-2 2.02v12.13c0 1.12.9 2.03 2 2.03h2.05c1.92 0 3.8.57 5.4 1.65.34.23.76.23 1.1 0a9.7 9.7 0 0 1 5.4-1.65" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 5v15" })
         ]
       }
@@ -1730,7 +1728,7 @@ var BotOff = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M20 20H6a2 2 0 0 1-2-2v-8c0-1.1.9-2 2-2h2m5.5 0H18a2 2 0 0 1 2 2v4.5" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 6V4.05a.1.1 0 0 0-.05-.05H10" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 6V4.05L11.95 4H10" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 13v2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 14h2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M22 14h-2" }),
@@ -1788,7 +1786,7 @@ var Bot = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 16, height: 12, x: 4, y: 8, rx: 2 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 8V4.05a.1.1 0 0 0-.05-.05H8" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 8V4.05L11.95 4H8" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 13v2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M15 13v2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 14h2" }),
@@ -2146,7 +2144,7 @@ var BugPlay = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14.5 3.5 16 2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3 13h3" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M15 7V6a3 3 0 1 0-6 0v1" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M20.87 16.31 15 13.48a.7.7 0 0 0-1 .63v6.6a.7.7 0 0 0 1.08.6l5.87-3.78a.7.7 0 0 0-.08-1.22Z" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M20.87 16.31 15 13.48a.7.7 0 0 0-1 .63v6.6a.7.7 0 0 0 1.08.6l5.87-3.78a.7.7 0 0 0-.08-1.22" })
         ]
       }
     );
@@ -2169,7 +2167,7 @@ var Bug = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 20a6 6 0 0 1-6-6v-4a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v4a6 6 0 0 1-6 6Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 20a6 6 0 0 1-6-6v-4a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v4a6 6 0 0 1-6 6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3 5v1a3 3 0 0 0 3 3m15-4v1a3 3 0 0 1-3 3" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3 21v-1a3 3 0 0 1 3-3m15 4v-1a3 3 0 0 0-3-3" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m8 2 1.5 1.5" }),
@@ -2200,12 +2198,6 @@ var Building = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 16, height: 20, x: 4, y: 2, rx: 2 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 6H8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 10H8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 14H8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 6H12" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 10H12" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 14H12" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.01 6H16" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.01 10H16" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.01 14H16" }),
@@ -2232,8 +2224,8 @@ var Cable = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 10h2a2 2 0 0 0 2-2V6a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2c0 1.1.9 2 2 2Z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M18 14h2a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-2c0-1.1.9-2 2-2Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 10h2a2 2 0 0 0 2-2V6a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2c0 1.1.9 2 2 2" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M18 14h2a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-2c0-1.1.9-2 2-2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3 3v2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17 21v-2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7 3v2" }),
@@ -2287,12 +2279,8 @@ var Calculator2 = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4c0-1.1.9-2 2-2Z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 14H8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 14H12" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 18H12" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 18H8" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4c0-1.1.9-2 2-2" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.01 14H16" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.01 18H16" })
         ]
@@ -2319,13 +2307,7 @@ var Calculator = react.forwardRef(
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 16, height: 20, x: 4, y: 2, rx: 2 }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 6h8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 10H8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 14H8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 14H12" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 18H12" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16 14v4" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 18H8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 10H12" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.01 10H16" })
         ]
       }
@@ -2577,7 +2559,6 @@ var CalendarRange = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 2v3" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16 2v3" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3 9h18" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.01 13H7" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.01 17H17" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M11 13h6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7 17h6" })
@@ -2685,10 +2666,10 @@ var Candy = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.86 21.85a4.2 4.2 0 0 0-2.32-1.18l-1-.16a.1.1 0 0 1-.04-.05l-.1-.86a4 4 0 0 0-1.13-2.33c-.25-.26-.06-.68.3-.68l4.1.03a1 1 0 0 1 1 1l-.1 3.96c0 .36-.45.53-.71.27Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.86 21.85a4.2 4.2 0 0 0-2.32-1.18l-1-.16-.04-.05-.1-.86a4 4 0 0 0-1.13-2.33c-.25-.26-.06-.68.3-.68l4.1.03a1 1 0 0 1 1 1l-.1 3.96c0 .36-.45.53-.71.27" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 8.5v9" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 8.42, height: 12.61, rx: 4.21, transform: "matrix(.7071 .7071 -.72774 .68586 13.61 4.7)" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21.73 6.73A4 4 0 0 1 20.6 4.4l-.1-.86a.1.1 0 0 0-.04-.05l-1-.16a4.2 4.2 0 0 1-2.32-1.18c-.26-.26-.7-.09-.72.27l-.1 3.95a1 1 0 0 0 1.01 1.01l4.1.03c.36 0 .55-.42.3-.68Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21.73 6.73A4 4 0 0 1 20.6 4.4l-.1-.86-.04-.05-1-.16a4.2 4.2 0 0 1-2.32-1.18.42.42 0 0 0-.72.27l-.1 3.95a1 1 0 0 0 1.01 1.01l4.1.03c.36 0 .55-.42.3-.68" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14 6.5v9" })
         ]
       }
@@ -2712,7 +2693,7 @@ var Cannabis = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 2.01C10.1 3.98 9.82 7.36 9.97 8.9q0 0 0 0 .05.14.03.1C8.97 7.85 5.79 6 3.05 6a.1.1 0 0 0-.05.05c.11 2.65 2.68 4.87 3.92 5.9q.02.04-.02.05A6.1 6.1 0 0 0 2 14.95q0 .05.03.07c1 .5 2.97.97 5.9.98q.03.01.02.05C6.5 18.48 6.97 18.03 6 20.93q0 .06.05.07c.71-.04 4.44-.58 5.9-2.96a.03.03 0 0 1 .06 0c1.46 2.38 5.32 3.03 6.03 3.07q.06-.01.05-.07c-.96-2.9-.63-2.56-2.08-5q-.01-.03.02-.04c2.93 0 4.9-.49 5.9-.98a.1.1 0 0 0 .02-.07A6.1 6.1 0 0 0 17.08 12q-.05-.02-.02-.05c1.25-.9 3.74-3.15 3.98-5.87a.1.1 0 0 0-.05-.05c-2.66-.14-5.77 1.79-6.93 2.91a.03.03 0 0 1-.05-.02c.12-1.6-.06-5-1.93-6.9a.1.1 0 0 0-.07 0Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 2.01C10.1 3.98 9.82 7.36 9.97 8.9q0 0 0 0L10 9C8.97 7.85 5.79 6 3.05 6L3 6.05c.11 2.65 2.68 4.87 3.92 5.9q.02.04-.02.05A6.1 6.1 0 0 0 2 14.95q0 .05.03.07c1 .5 2.97.97 5.9.98q.03.01.02.05C6.5 18.48 6.97 18.03 6 20.93q0 .06.05.07c.71-.04 4.44-.58 5.9-2.96a.03.03 0 0 1 .06 0c1.46 2.38 5.32 3.03 6.03 3.07q.06-.01.05-.07c-.96-2.9-.63-2.56-2.08-5q-.01-.03.02-.04c2.93 0 4.9-.49 5.9-.98l.02-.07A6.1 6.1 0 0 0 17.08 12q-.05-.02-.02-.05c1.25-.9 3.74-3.15 3.98-5.87l-.05-.05c-2.66-.14-5.77 1.79-6.93 2.91a.03.03 0 0 1-.05-.02c.12-1.6-.06-5-1.93-6.9z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 18.5V22" })
         ]
       }
@@ -2763,7 +2744,7 @@ var Captions = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7 11h2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M15 15h2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M13 11h4" }),
@@ -2796,7 +2777,6 @@ var CarFront = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m19 10 2-3" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5 18v2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M19 18v2" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.01 14H7" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.01 14H17" })
         ]
       }
@@ -2826,7 +2806,6 @@ var CarTaxiFront = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m19 10 2-3" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5 18v2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M19 18v2" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.01 14H7" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.01 14H17" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 2h4" })
         ]
@@ -2877,7 +2856,7 @@ var Carrot = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m3.75 21.68 10.2-5.07a5.1 5.1 0 0 0 1.3-8.14 4.94 4.94 0 0 0-8 1.42L2.4 20.32c-.4.87.5 1.78 1.35 1.36Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m3.75 21.68 10.2-5.07a5.1 5.1 0 0 0 1.3-8.14 4.94 4.94 0 0 0-8 1.42L2.4 20.32c-.4.87.5 1.78 1.35 1.36" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m15.38 8.6 4.36-.9a2.06 2.06 0 0 1 2.45 2.24c-.16 1.6-2 2.4-3.27 1.42zm0 0L12.8 5.3a2.08 2.08 0 0 1 1.48-3.38 2.1 2.1 0 0 1 2.12 2.6z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m6 14 1.5 1.5" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m14 16-2-2.5" })
@@ -2903,9 +2882,9 @@ var CassetteTape = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 20h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2Z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M18 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 20h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M18 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 12h8" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m6 20 .81-3.24a1 1 0 0 1 .97-.76h8.44a1 1 0 0 1 .97.76L18 20" })
         ]
@@ -2958,7 +2937,6 @@ var Cat = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m3.97 10.25-.85-6.02c-.07-.5.24-.97.74-1.01 1.45-.12 3.85.2 6.11 2.12q.03.03.06 0c.53-.32 2-.75 3.94.01h.05c1.08-1.08 3.7-2.84 6.25-2.22.44.1.69.55.62 1l-.86 6.16q-.02.22.03.42c3.68 14.2-20.73 13.24-16.15.04q.1-.25.05-.5Z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 13H8" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.01 13H16" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M11 17h2" })
         ]
@@ -2983,12 +2961,11 @@ var CctvOff = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m2.1 9.14.93.38V9.5l.02-.02zM4.8 4.89a1 1 0 0 0-.59-1.27c-.52-.2-1.1.07-1.3.59l.95.34zm-1.62 7.17-.4.91zm12.65 3.91a1 1 0 0 0-.52-1.3c-.5-.22-1.1.01-1.32.52l.92.4zm-2.5.28.41-.91zM2.12 9.14l.94.34 1.74-4.59-.94-.34-.94-.34-1.74 4.58zm1.06 2.92.4-.92c-.54-.23-.85-.9-.54-1.62l-.92-.38-.92-.4a3.15 3.15 0 0 0 1.58 4.23zm11.73 3.52-.92-.4a.3.3 0 0 1-.14.15q-.1.02-.1 0l-.41.92-.4.92a2.24 2.24 0 0 0 2.89-1.2zm-1.57.67.4-.92-10.17-4.2-.4.93-.38.92 10.16 4.2z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10.9 3.8c-.5-.22-1.1 0-1.32.51-.22.5 0 1.1.51 1.31l.41-.91zm6.35 3.8-.4.91zm.52 1.46-.92-.39zm-2 2.05c-.21.5.02 1.09.53 1.3.5.22 1.1-.01 1.32-.52l-.92-.39zM10.5 4.7l-.4.91 6.74 2.9.4-.92.41-.92-6.74-2.89zm7.27 4.35-.92-.39-1.07 2.44.92.39.92.4 1.07-2.45zm-.52-1.46-.4.91v.01l.02.02q.01.04-.02.13l.92.4.92.38c.46-1.03.07-2.3-1.04-2.77z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3.85 4.55 2.1 9.14c-.51 1.16-.04 2.45 1.06 2.92l10.16 4.2c.58.24 1.3-.06 1.57-.68" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m10.5 4.7 6.75 2.9c.55.24.78.88.52 1.46L16.7 11.5" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m20.34 14.5 1.6-3.62-.01-.02-5.1.34" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 21v-4" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 19h3.35a1 1 0 0 0 .91-.6L8 14.5" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.01 8.5H7" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m2 2 20 20" })
         ]
       }
@@ -3012,11 +2989,10 @@ var Cctv = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m3.17 12.06-.4.91zM2.1 9.14l.92.38V9.5l.02-.02zm12.79 6.44.92.4zm-1.57.67.4-.91zm3.92-8.65-.4.91zm.52 1.46-.92-.39zM7 3.2l.4-.91zM3.85 4.55l-.92-.39-.01.02-.01.03zM6.99 3.2l-.4.92 10.25 4.4.4-.92.41-.92L7.4 2.28zm10.78 5.86-.92-.39-2.87 6.52.92.4.92.38 2.87-6.52zm-4.44 7.2.4-.93-10.17-4.2-.4.93-.38.92 10.16 4.2zM2.1 9.13l.94.34 1.74-4.59-.94-.34-.94-.34-1.74 4.58zm1.06 2.92.4-.92c-.54-.23-.85-.9-.54-1.62l-.92-.38-.92-.4a3.15 3.15 0 0 0 1.58 4.23zm11.73 3.52-.92-.4a.3.3 0 0 1-.14.15q-.1.02-.1 0l-.41.92-.4.92a2.24 2.24 0 0 0 2.89-1.2zm2.35-7.98-.4.91v.01l.02.02q.01.04-.02.13l.92.4.92.38c.46-1.03.07-2.3-1.04-2.77zM6.99 3.2l.4-.91a3.47 3.47 0 0 0-4.46 1.87l.92.39.92.39c.34-.78 1.2-1.09 1.81-.82z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m3.17 12.06 10.16 4.2c.58.24 1.3-.06 1.57-.68l2.87-6.52c.26-.58.03-1.22-.52-1.46L6.99 3.2c-1.17-.5-2.6.11-3.14 1.35L2.1 9.14c-.51 1.16-.04 2.45 1.06 2.92Z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m15.9 13.33 3.22 3.88h.02l2.8-6.33-.01-.02-5.1.34" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 21v-4" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 19h3.35a1 1 0 0 0 .91-.6L8 14.5" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.01 8.5H7" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 19h3.35a1 1 0 0 0 .91-.6L7 16.76l1-2.25" })
         ]
       }
     );
@@ -4284,9 +4260,7 @@ var CirclePercent = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Circle, { cx: 12, cy: 12, r: 10 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m15 9-6 6" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9.01 9H9" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M15.01 15H15" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m15 9-6 6" })
         ]
       }
     );
@@ -4338,7 +4312,7 @@ var CirclePlay = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Circle, { cx: 12, cy: 12, r: 10 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 8.8v6.4a1 1 0 0 0 1.53.84l5.11-3.2a1 1 0 0 0 0-1.69l-5.11-3.2A1 1 0 0 0 9 8.8Z" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 8.8v6.4a1 1 0 0 0 1.53.84l5.11-3.2a1 1 0 0 0 0-1.69l-5.11-3.2A1 1 0 0 0 9 8.8" })
         ]
       }
     );
@@ -4412,8 +4386,7 @@ var CircleQuestionMark = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Circle, { cx: 12, cy: 12, r: 10 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 9c.89-3.1 5.85-2.16 5.45 1.11-.11.92-1.06 1.4-1.76 1.99q-.4.32-.69.9" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 17H12" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 9c.89-3.1 5.85-2.16 5.45 1.11-.11.92-1.06 1.4-1.76 1.99q-.4.32-.69.9" })
         ]
       }
     );
@@ -4468,6 +4441,30 @@ var CircleSlash = react.forwardRef(
   }
 );
 CircleSlash.displayName = "CircleSlash";
+var CircleStop = react.forwardRef(
+  ({
+    size = 24,
+    color = "currentColor",
+    strokeWidth = 2,
+    ...props
+  }, ref) => {
+    return /* @__PURE__ */ jsxRuntime.jsxs(
+      IconBase,
+      {
+        ref,
+        size,
+        color,
+        strokeWidth,
+        ...props,
+        children: [
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Circle, { cx: 12, cy: 12, r: 10 }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 6, height: 6, x: 9, y: 9, rx: 1 })
+        ]
+      }
+    );
+  }
+);
+CircleStop.displayName = "CircleStop";
 var CircleUser = react.forwardRef(
   ({
     size = 24,
@@ -4518,7 +4515,7 @@ var CircleX = react.forwardRef(
   }
 );
 CircleX.displayName = "CircleX";
-var Circle41 = react.forwardRef(
+var Circle42 = react.forwardRef(
   ({
     size = 24,
     color = "currentColor",
@@ -4538,7 +4535,7 @@ var Circle41 = react.forwardRef(
     );
   }
 );
-Circle41.displayName = "Circle";
+Circle42.displayName = "Circle";
 var Citrus = react.forwardRef(
   ({
     size = 24,
@@ -4555,8 +4552,8 @@ var Citrus = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.07 4.34a8.21 8.21 0 0 0 11.57 11.57" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14.2 22c2.77 0 5.32-1.09 7.37-2.66a.5.5 0 0 0 .04-.73L5.38 2.38a.5.5 0 0 0-.72.04A12 12 0 0 0 2 9.88C2 16.58 7.46 22 14.2 22Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.45 5A8.3 8.3 0 0 0 19 16.54" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14.2 22c2.77 0 5.32-1.09 7.37-2.66a.5.5 0 0 0 .04-.73L5.38 2.38a.5.5 0 0 0-.72.04A12 12 0 0 0 2 9.88C2 16.58 7.46 22 14.2 22" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.5 10H12a2 2 0 0 1 2 2v5.5" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M13.5 10.5 9 15" })
         ]
@@ -4638,7 +4635,7 @@ var ClipboardCopy = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M20 14h-8" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m15 18-3.99-3.96a.05.05 0 0 1 0-.08L15 10" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 4H6a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2v-2" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1Z" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1" })
         ]
       }
     );
@@ -4695,7 +4692,7 @@ var ClipboardPaste = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M11 14h8" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m16 18 3.99-3.96a.05.05 0 0 0 0-.08L16 10" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 4H6a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1Z" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1" })
         ]
       }
     );
@@ -4721,8 +4718,8 @@ var ClipboardPenLine = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M19.73 5A2 2 0 0 0 18 4h-2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 4H6a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 18h1" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m13 17.98.82-3.3a1 1 0 0 1 .24-.4l4.72-4.73a1.89 1.89 0 1 1 2.67 2.67l-4.72 4.72a1 1 0 0 1-.42.24l-3.29.82q-.02 0-.02-.02Z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1Z" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m13 17.98.82-3.3a1 1 0 0 1 .24-.4l4.72-4.73a1.89 1.89 0 1 1 2.67 2.67l-4.72 4.72a1 1 0 0 1-.42.24l-3.29.82q-.02 0-.02-.02" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1" })
         ]
       }
     );
@@ -4748,7 +4745,7 @@ var ClipboardPen = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M20 8V6a2 2 0 0 0-2-2h-2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 4H6a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h1.5" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m11.5 21.97.93-3.7a1 1 0 0 1 .27-.47l5.3-5.3a2.12 2.12 0 0 1 3 3l-5.3 5.3a1 1 0 0 1-.47.27l-3.7.92z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1Z" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1" })
         ]
       }
     );
@@ -4799,7 +4796,7 @@ var ClipboardType = react.forwardRef(
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6c0-1.1.9-2 2-2h2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 12.5v-1.45q0-.05.05-.05h5.9q.05 0 .05.05v1.45" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 6h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 11v6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M11 17h2" })
         ]
@@ -5018,8 +5015,6 @@ var CloudHail = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 15v2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M13 16v2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17 15v2" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9.01 21z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M13.01 22z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.01 21H17" })
         ]
       }
@@ -5196,11 +5191,7 @@ var CloudSnow = react.forwardRef(
         children: [
           /* @__PURE__ */ jsxRuntime.jsxs(Svg.G, { clipPath: "url(#a)", children: [
             /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M20.79 14q.21-.65.21-1.36a4.3 4.3 0 0 0-4.67-4.35A5.3 5.3 0 0 0 11.47 5a5.4 5.4 0 0 0-5.3 5.45A3.23 3.23 0 0 0 3 13.73c0 1.38.83 2.56 2 3.04" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9.01 16z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9.01 20z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M13.01 21z" }),
             /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.01 20H17" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M13.01 17z" }),
             /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.01 16H17" })
           ] }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Defs, { children: /* @__PURE__ */ jsxRuntime.jsx(Svg.ClipPath, { id: "a", children: /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 24, height: 24 }) }) })
@@ -5330,7 +5321,7 @@ var Clover = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.8 3.8a2.67 2.67 0 0 1 3.82 0l.37.38H12l.37-.37a2.67 2.67 0 0 1 3.83 0 2.9 2.9 0 0 1-.01 3.98 2.9 2.9 0 0 1 4 0 2.67 2.67 0 0 1 0 3.83l-.38.37V12l.37.37a2.67 2.67 0 0 1 0 3.83 2.96 2.96 0 0 1-4.03 0 2.9 2.9 0 0 1 .05 3.98 2.67 2.67 0 0 1-3.83 0l-.37-.37H12l-.37.37a2.67 2.67 0 0 1-3.83 0 2.9 2.9 0 0 1 0-3.98 2.9 2.9 0 0 1-3.98 0 2.67 2.67 0 0 1 0-3.83l.37-.37V12l-.37-.37a2.67 2.67 0 0 1 0-3.83 2.9 2.9 0 0 1 3.98 0 2.9 2.9 0 0 1 0-3.98Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.8 3.8a2.67 2.67 0 0 1 3.82 0l.37.38H12l.37-.37a2.67 2.67 0 0 1 3.83 0 2.9 2.9 0 0 1-.01 3.98 2.9 2.9 0 0 1 4 0 2.67 2.67 0 0 1 0 3.83l-.38.37V12l.37.37a2.67 2.67 0 0 1 0 3.83 2.96 2.96 0 0 1-4.03 0 2.9 2.9 0 0 1 .05 3.98 2.67 2.67 0 0 1-3.83 0l-.37-.37h0l-.37.37a2.67 2.67 0 0 1-3.83 0 2.9 2.9 0 0 1 0-3.98 2.9 2.9 0 0 1-3.98 0 2.67 2.67 0 0 1 0-3.83l.37-.37v0l-.37-.37a2.67 2.67 0 0 1 0-3.83 2.9 2.9 0 0 1 3.98 0 2.9 2.9 0 0 1 0-3.98Z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 22 16.5 7.5" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m7.5 7.5 9 9" })
         ]
@@ -5355,7 +5346,7 @@ var Club = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 14a5.8 5.8 0 0 1 4-5.51V8a6 6 0 1 1 12 0v.49l.01.01A5.8 5.8 0 0 1 22 14a6 6 0 0 1-10.01 4.48A6 6 0 0 1 2 14Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 14a5.8 5.8 0 0 1 4-5.51V8a6 6 0 1 1 12 0v.49l.01.01A5.8 5.8 0 0 1 22 14a6 6 0 0 1-10.01 4.48A6 6 0 0 1 2 14" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 18.5V22" })
         ]
       }
@@ -5428,7 +5419,7 @@ var CoffeeBean = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.66 17.66c-3.9 3.9-9.6 4.54-12.73 1.41s-2.5-8.82 1.41-12.73c3.9-3.9 9.6-4.54 12.73-1.41s2.5 8.82-1.41 12.73Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.66 17.66c-3.9 3.9-9.6 4.54-12.73 1.41s-2.5-8.82 1.41-12.73c3.9-3.9 9.6-4.54 12.73-1.41s2.5 8.82-1.41 12.73" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M19.07 4.94c-2 .6-6.57 1.99-7.08 7.07-.49 4.99-5.06 6.48-7.07 7.07" })
         ]
       }
@@ -5717,7 +5708,6 @@ var Computer = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 20, height: 8, x: 2, y: 14, rx: 2 }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 16, height: 12, x: 4, y: 2, rx: 2 }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 6h1" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.01 18H6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 18h6" })
         ]
       }
@@ -5741,7 +5731,7 @@ var ConciergeBell = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3 20h18a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3 20h18a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 16a8 8 0 1 1 16 0" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 8V4" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 4h4" })
@@ -5875,14 +5865,10 @@ var Cookie = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21.93 13.55A10.06 10.06 0 0 1 12 22 10 10 0 0 1 2 12c0-5 3.66-9.18 8.45-9.93.3-.05.55.19.58.48A5 5 0 0 0 16 7h.02c.53 0 .98.47.98 1a5 5 0 0 0 4.45 4.97c.3.03.53.29.48.58Z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 8H8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 14H8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 17H12" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21.93 13.55A10.06 10.06 0 0 1 12 22 10 10 0 0 1 2 12c0-5 3.66-9.18 8.45-9.93.3-.05.55.19.58.48A5 5 0 0 0 16 7h.02c.53 0 .98.47.98 1a5 5 0 0 0 4.45 4.97c.3.03.53.29.48.58" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M22.01 8H22" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21.01 3H21" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.01 2H16" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 12H12" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.01 16H16" })
         ]
       }
@@ -5958,7 +5944,7 @@ var CopyMinus = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 16a2 2 0 0 1-2-2V4c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 8h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V10c0-1.1.9-2 2-2Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 8h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V10c0-1.1.9-2 2-2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 15h6" })
         ]
       }
@@ -5983,7 +5969,7 @@ var CopyPlus = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 16a2 2 0 0 1-2-2V4c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 8h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V10c0-1.1.9-2 2-2Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 8h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V10c0-1.1.9-2 2-2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 15h6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M15 12v6" })
         ]
@@ -6009,7 +5995,7 @@ var CopySlash = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 16a2 2 0 0 1-2-2V4c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 8h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V10c0-1.1.9-2 2-2Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 8h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V10c0-1.1.9-2 2-2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m12 18 6-6" })
         ]
       }
@@ -6275,7 +6261,7 @@ var Cpu2 = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6c0-1.1.9-2 2-2Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6c0-1.1.9-2 2-2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14 8h1a1 1 0 0 1 1 1v1" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16 14v1a1 1 0 0 1-1 1h-1" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 16H9a1 1 0 0 1-1-1v-1" }),
@@ -6484,11 +6470,11 @@ var Croissant = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m18.72 6.8-.82.58-.03-.04-.02-.05zm-2.53-4.4.81-.58.03.04.03.05zm-.28-.15-.03 1zm2.26 5.73.6.8zm-2.27 1.8-.6-.8c.42-.32.75-.6 1.1-.88s.71-.58 1.17-.92l.6.8.6.8c-.42.3-.75.58-1.1.86-.34.28-.7.58-1.17.93zm2.82-2.98-.87.5-2.53-4.4.87-.5.87-.5 2.52 4.4zm-2.53-4.4-.81.59q.18.25.5.26l.03-1 .02-1c.43.02.82.23 1.07.57zm-.28-.15-.03 1a10 10 0 0 0-4.88.9l-.46-.89-.45-.89a12 12 0 0 1 5.84-1.11zm2.26 5.73-.6-.8.27-.24.02-.03-.02.05-.02.13q0 .08.03.17t.05.12l.82-.58.8-.59a1.5 1.5 0 0 1 .05 1.74 3 3 0 0 1-.8.83z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.58 3.9a1 1 0 1 1-1.02-1.72l.51.86zm1.6 4.54a1 1 0 0 1-.72-1.86l.36.93zm-2.11-5.4-.51-.86c2.16-1.28 4.48-.55 5.4 1.11a3 3 0 0 1 .06 2.86 5 5 0 0 1-2.83 2.29l-.37-.93-.36-.93c1.09-.43 1.58-.94 1.77-1.32.18-.36.15-.7-.01-1-.33-.59-1.36-1.12-2.64-.36z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m10.19 18.22.33-.94-.05-.02-.05-.01zm-4.94-1.15-.33.94.05.02.05.01zm-.23-.23.95-.31zm6.15.52.94.34zm1.07-2.69-.93-.35-.54 1.32c-.17.41-.35.84-.54 1.38l.94.34.94.34c.18-.49.34-.88.51-1.29s.36-.84.56-1.38zm-2.05 3.55.23-.97-4.94-1.16-.23.98-.23.97 4.94 1.15zm-4.94-1.15.33-.95q.28.1.4.41l-.96.31-.95.31c.13.4.45.72.85.86zm-.23-.23.95-.31a10 10 0 0 1-.53-4.93l-.99-.17-.98-.18c-.37 2-.06 3.88.6 5.9zm6.15.52-.94-.34-.16.33-.01.02.03-.03.12-.06a.5.5 0 0 1 .31 0l-.33.94-.33.94a1.5 1.5 0 0 0 1.68-.45c.3-.32.47-.74.57-1z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m3.4 10.61-.43.91zm9.76 4.5.42-.9zm3.34-4.4.77-.64zm-6.88-8.1.77-.65zm-1.01-.2-.46-.9zM2.94 9.37l.93.35zm13.42 4.84-.78-.63zM3.39 10.6l-.42.91 9.77 4.5.42-.9.42-.9L3.81 9.7zm13.11.1.77-.64-6.88-8.1-.77.64-.76.64 6.88 8.11zm-7.9-8.3-.45-.9C6.37 2.42 3.62 4.73 2 9.01l.94.36.93.35c1.44-3.8 3.84-5.74 5.2-6.42zm1.02.2.77-.65a1.8 1.8 0 0 0-2.24-.45l.46.9.45.89h-.11l-.1-.05zm6.74 11.6.78.63c1.12-1.38 1.29-3.4.13-4.77l-.77.64-.76.65c.43.5.47 1.44-.16 2.22zm-3.2.9-.42.92c1.54.7 3.34.11 4.4-1.2l-.78-.62-.78-.63c-.59.73-1.44.89-2 .63zm-9.77-4.5.42-.9.04.02.01.03.01-.04-.93-.35L2 9.02c-.36.95 0 2.05.97 2.5z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.07 18a1 1 0 0 0-1.92-.56l.96.29zm4.83.2a1 1 0 1 0-2-.16l1 .08zm-5.8-.47-.95-.28c-.71 2.42.7 4.43 2.55 4.85.94.21 1.97 0 2.79-.74q1.21-1.11 1.41-3.36l-1-.08-1-.09c-.1 1.17-.45 1.77-.76 2.06q-.46.4-1 .26c-.7-.16-1.47-1-1.07-2.34z" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m4.49 9.89 7.86 5.42c.67.46 1.31 1.08 2.16.36.86-.71.4-1.48.06-2.23L10.7 4.67a1.1 1.1 0 0 0-1.73-.41L4.4 8.1c-.57.47-.52 1.36.09 1.79" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.67 16c-1.45 1.78-6.79 1.01-8.88-.96-1.64-1.56-.39-4.1.72-5.54" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M15 13.92c2.24-.76 2.61-6.38 1.04-8.8-1.13-1.75-3.62-1.11-5.25-.33" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4.08 15.5c-.72 3.42 3.76 9.57 6.92 1.59" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16 5.07c3.24-.76 9.04 5.1.7 6.93" })
         ]
       }
     );
@@ -6538,7 +6524,7 @@ var Crown3 = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m11.86 7.08-3.01 5.28a.16.16 0 0 1-.23.06L4.25 9.5a.16.16 0 0 0-.24.18l2.17 8.7c.09.37.41.62.78.62h10.08c.37 0 .7-.25.78-.61L20 9.68a.16.16 0 0 0-.24-.18l-4.37 2.92a.16.16 0 0 1-.23-.06l-3-5.28a.16.16 0 0 0-.29 0Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m11.86 7.08-3.01 5.28a.16.16 0 0 1-.23.06L4.25 9.5a.16.16 0 0 0-.24.18l2.17 8.7a.8.8 0 0 0 .78.62h10.08a.8.8 0 0 0 .78-.61L20 9.68a.16.16 0 0 0-.24-.18l-4.37 2.92a.16.16 0 0 1-.23-.06l-3-5.28a.16.16 0 0 0-.29 0Z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Circle, { cx: 12, cy: 5, r: 1 }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Circle, { cx: 21, cy: 8, r: 1 }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Circle, { cx: 3, cy: 8, r: 1 })
@@ -6588,7 +6574,7 @@ var Cuboid = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 10.08v5.95c0 .71.36 1.37.94 1.75l6.04 3.9c.63.41 1.42.43 2.06.04l9.97-6.02c.61-.37.99-1.05.99-1.78V7.97c0-.71-.36-1.37-.94-1.75l-6.04-3.9a1.9 1.9 0 0 0-2.06-.04L2.99 8.3C2.38 8.67 2 9.35 2 10.08Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 10.08v5.95c0 .71.36 1.37.94 1.75l6.04 3.9c.63.41 1.42.43 2.06.04l9.97-6.02c.61-.37.99-1.05.99-1.78V7.97a2.1 2.1 0 0 0-.94-1.75l-6.04-3.9a1.9 1.9 0 0 0-2.06-.04L2.99 8.3A2.1 2.1 0 0 0 2 10.08" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 13.5v8" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m2.5 9 7 4.2a1 1 0 0 0 1 .01L21.5 7" })
         ]
@@ -6664,7 +6650,7 @@ var Dam = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7 21h3.88a1 1 0 0 0 1-1.11l-1.78-16a1 1 0 0 0-1-.89H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7 21h3.88a1 1 0 0 0 1-1.11l-1.78-16a1 1 0 0 0-1-.89H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 18H2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 14H2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 10H2" }),
@@ -6721,7 +6707,7 @@ var DatabaseSearch = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21 5c0 1.66-4.03 3-9 3S3 6.66 3 5s4.03-3 9-3 9 1.34 9 3Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21 5c0 1.66-4.03 3-9 3S3 6.66 3 5s4.03-3 9-3 9 1.34 9 3" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M11.5 15C6.76 14.9 3 13.6 3 12" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 22c-4.97 0-9-1.34-9-3V5" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21 11.5V5" }),
@@ -6801,7 +6787,7 @@ var Delete = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m2.33 12.74 6.4 5.73c.38.34.87.53 1.38.53h9.84c1.13 0 2.05-.9 2.05-2V7c0-1.1-.92-2-2.05-2h-9.84c-.5 0-1 .19-1.38.53l-6.4 5.73a.98.98 0 0 0 0 1.48Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m2.33 12.74 6.4 5.73c.38.34.87.53 1.38.53h9.84c1.13 0 2.05-.9 2.05-2V7c0-1.1-.92-2-2.05-2h-9.84c-.5 0-1 .19-1.38.53l-6.4 5.73a.98.98 0 0 0 0 1.48" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m12 9 6 6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m18 9-6 6" })
         ]
@@ -6903,9 +6889,7 @@ var DiamondPercent = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m2.58 10.61 8.03-8.03a1.97 1.97 0 0 1 2.78 0l8.03 8.03c.77.77.77 2.01 0 2.78l-8.03 8.03c-.77.77-2.01.77-2.78 0L2.58 13.4a1.97 1.97 0 0 1 0-2.78Z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m9.53 14.48 4.94-4.95" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14.5 14.5h.01" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9.51 9.5H9.5" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m9.53 14.48 4.94-4.95" })
         ]
       }
     );
@@ -7048,19 +7032,17 @@ var Dna = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsxs(Svg.G, { clipPath: "url(#a)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M1.36 12.35c-.48.25-.69.87-.46 1.38s.8.72 1.29.46l-.42-.92zM12 12l.23-1zm10.61-.33c.5-.24.72-.85.5-1.37a.93.93 0 0 0-1.27-.5l.39.93zm-20.84 1.6.42.92c1.36-.72 2.5-1.29 3.91-1.55 1.4-.27 3.14-.24 5.67.37L12 12l.23-1c-2.7-.66-4.7-.72-6.43-.4a15 15 0 0 0-4.44 1.75zM12 12l-.23 1c3.03.74 5.16.72 6.86.33 1.67-.39 2.91-1.14 3.98-1.66l-.38-.94-.39-.94c-1.25.61-2.18 1.2-3.58 1.52-1.36.32-3.19.37-6.03-.32z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M15.72 1.28a.93.93 0 0 1 1.37-.02c.37.4.37 1.05-.01 1.46L16.4 2zm-2 6.71c-.16.55-.7.85-1.22.68-.5-.17-.78-.75-.6-1.29l.91.3zM16.4 2l.68.72c-1.47 1.58-2.6 2.87-3.35 5.27l-.92-.3-.92-.31c.9-2.88 2.32-4.47 3.83-6.1z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10.17 16.34c.18-.54.74-.83 1.24-.65s.77.77.58 1.3l-.9-.32zM8.3 22.7a.93.93 0 0 1-1.36.07 1.1 1.1 0 0 1-.04-1.45l.7.69zm2.78-6.02L12 17c-1 3-2.53 4.37-3.69 5.7l-.7-.7-.7-.7c1.27-1.45 2.44-2.45 3.27-4.96z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14.3 6.27a.92.92 0 0 0-1.35-.22c-.44.33-.55.98-.24 1.44l.8-.61zm-.72 2.53c.31.46.91.56 1.35.22s.54-.98.24-1.44l-.8.6zm-.08-1.92-.79.6.87 1.32.8-.61.79-.61-.88-1.31z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17.5 11.07a.92.92 0 0 0-1.35-.22c-.44.33-.54.98-.23 1.44l.79-.61zm-1 2.1c.3.45.9.55 1.35.21.43-.33.54-.98.23-1.44l-.79.61zm.2-1.5-.78.62.58.87.79-.6.8-.62-.59-.87z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7.8 11.28a.92.92 0 0 0-1.35-.23c-.44.34-.55.99-.24 1.45l.8-.61zm-1.3 1.65c.3.46.91.56 1.35.22.44-.33.54-.98.23-1.44l-.79.61zM7 11.9l-.8.6.3.44.8-.6.78-.62-.29-.43z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10.42 15.2a.92.92 0 0 0-1.35-.22c-.44.34-.54.98-.24 1.44l.8-.6zm-.71 2.53c.3.46.9.56 1.34.22.44-.33.55-.98.24-1.44l-.8.61zm-.09-1.92-.79.61.88 1.31.79-.6.79-.62-.87-1.3z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.67 2.45a.92.92 0 0 0-1.35-.22c-.44.34-.54.98-.23 1.44l.79-.6zm.46 4.28c.3.46.9.56 1.34.22s.55-.98.24-1.44l-.8.6zm-1.25-3.67-.8.61 2.05 3.06.79-.61.79-.61-2.04-3.06z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21.33 9.44A.92.92 0 0 0 20 9.2c-.44.34-.55.99-.24 1.45l.8-.61zm-1 2.09c.3.46.91.56 1.35.22s.54-.98.24-1.44l-.8.6zm.21-1.48-.8.6.6.88.78-.61.8-.61-.59-.87z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.58 16.84a.92.92 0 0 0-1.34-.23c-.44.34-.55.99-.24 1.45l.8-.61zm.46 4.27c.3.46.9.56 1.35.22.43-.33.54-.98.23-1.44l-.79.61zm-3.08-8.2a.92.92 0 0 0-1.35-.22c-.43.33-.54.98-.23 1.44l.79-.61zm-1.3 1.65c.31.46.92.56 1.35.23s.55-.99.24-1.45l-.8.61zm3.13 2.89-.8.6 2.05 3.06.8-.6.78-.62-2.04-3.05zm-2.62-3.93-.8.6.3.44.79-.6.8-.62-.3-.43z" })
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Defs, { children: /* @__PURE__ */ jsxRuntime.jsx(Svg.ClipPath, { id: "a", children: /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 24, height: 24 }) }) })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 14c2.67-2.27 4.9-4 10-2 5.74 2.24 7.73-.22 10-2" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14 2c-1.57 1.85-2.88 3.48-2.88 6" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.9 16c.03 2.87-1.62 4.36-2.9 6" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m6.5 11.5.75.75" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m18 12.5-.75-.75" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m10 15 2.5 2.5" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14.5 9 12 6.5" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m3 14 1.12 1.12" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m21.5 10-1.12-1.12" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m7 18 3 3" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m17.5 6-3-3" })
         ]
       }
     );
@@ -7826,8 +7808,7 @@ var FileQuestionMark = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 4c0-1.1.9-2 2-2h7.17a2 2 0 0 1 1.42.59L19.4 7.4a2 2 0 0 1 .6 1.43V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 10c.42-1.17 1.57-2 2.91-2C13.61 8 15 9.34 15 11s-2 2.5-3.09 3" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 18z" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 10c.42-1.17 1.57-2 2.91-2C13.61 8 15 9.34 15 11s-2 2.5-3.09 3" })
         ]
       }
     );
@@ -8088,7 +8069,7 @@ var Flame = react.forwardRef(
         color,
         strokeWidth,
         ...props,
-        children: /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5 15c0-1.27.4-1.97 1-3v.01a2.56 2.56 0 0 0 3.63 1.72c.51-.26.88-.76 1-1.32.2-.88-.1-1.7-.4-2.6l-.01-.03c-.77-2.2-.99-5.19 1.7-6.74q.07-.03.08.04c.08 2.19 3.28 6.07 5.36 8.26q.64.65 1.09 1.46c.34.66.55 1.28.55 2.2a7 7 0 1 1-14 0Z" })
+        children: /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5 15c0-1.27.4-1.97 1-3v.01a2.56 2.56 0 0 0 3.63 1.72c.51-.26.88-.76 1-1.32.2-.88-.1-1.7-.4-2.6l-.01-.03c-.77-2.2-.99-5.19 1.7-6.74q.07-.03.08.04c.08 2.19 3.28 6.07 5.36 8.26q.64.65 1.09 1.46c.34.66.55 1.28.55 2.2a7 7 0 1 1-14 0" })
       }
     );
   }
@@ -9220,6 +9201,30 @@ var Handbag = react.forwardRef(
   }
 );
 Handbag.displayName = "Handbag";
+var HardDrive = react.forwardRef(
+  ({
+    size = 24,
+    color = "currentColor",
+    strokeWidth = 2,
+    ...props
+  }, ref) => {
+    return /* @__PURE__ */ jsxRuntime.jsxs(
+      IconBase,
+      {
+        ref,
+        size,
+        color,
+        strokeWidth,
+        ...props,
+        children: [
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 12v6c0 1.1.9 2 2 2h16a2 2 0 0 0 2-2v-6l-3.77-6.95A2 2 0 0 0 16.48 4H7.52a2 2 0 0 0-1.75 1.05z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3 12h18" })
+        ]
+      }
+    );
+  }
+);
+HardDrive.displayName = "HardDrive";
 var Hashtag = react.forwardRef(
   ({
     size = 24,
@@ -9408,10 +9413,6 @@ var Hotel = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 16, height: 20, x: 4, y: 2, rx: 2 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 7H8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.01 11H8" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 7H12" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 11H12" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.01 7H16" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16.01 11H16" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14 15v7m-4 0v-7" }),
@@ -11459,49 +11460,21 @@ var PartyPopper = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsxs(Svg.G, { clipPath: "url(#a)", children: [
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Ellipse, { cx: 1.89, cy: 4.71, rx: 1.89, ry: 4.71, transform: "rotate(-45.41 16.77 -.87)skewX(.16)" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m2.41 21.59.93.37zm5.46-10.87a1 1 0 0 0-1.86-.74l.93.36zm6.2 7.14a1 1 0 1 0-.78-1.84l.39.92zm-11.6 3.8.4.91zm-.06-.07.93.37 4.53-11.24-.93-.38-.93-.37-4.53 11.25zm11.27-4.65-.4-.92-11.2 4.71.4.92.39.92 11.2-4.7zM2.4 21.6l-.93-.37c-.35.86.53 1.72 1.39 1.35l-.4-.92-.38-.92a.95.95 0 0 1 1.25 1.23z" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14.5 9.5c-.13-.83.68-2 2.82-2 .9 0 2.18-.5 2.18-2.5 0-.83.9-2.6 2.5-3" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 6c0-.56-.2-1.73 1-2s1-1.44 1-2" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M18.02 16.06c.56 0 1.74.2 2-1 .27-1.2 1.45-1 2-1" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21 20h.01" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16 2h.01" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M22 10h.01" }),
-            /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 2h.01" })
-          ] }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Defs, { children: /* @__PURE__ */ jsxRuntime.jsx(Svg.ClipPath, { id: "a", children: /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 24, height: 24 }) }) })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7 10 2 21.93q0 .07.07.07L14 17" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14.5 9.5c-.13-.83.68-2 2.82-2 .9 0 2.18-.5 2.18-2.5 0-.83.9-2.6 2.5-3" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 6c0-.56-.2-1.73 1-2s1-1.44 1-2" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M18.02 16.06c.56 0 1.74.2 2-1 .27-1.2 1.45-1 2-1" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21 20h.01" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16 2h.01" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M22 10h.01" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 2z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.58 11.35c2.03 2.02 2.97 4.38 2.1 5.3-.88.9-3.23.01-5.26-2-2.03-2.02-2.97-4.38-2.1-5.3.88-.9 3.23-.01 5.26 2" })
         ]
       }
     );
   }
 );
 PartyPopper.displayName = "PartyPopper";
-var PauseCircle = react.forwardRef(
-  ({
-    size = 24,
-    color = "currentColor",
-    strokeWidth = 2,
-    ...props
-  }, ref) => {
-    return /* @__PURE__ */ jsxRuntime.jsxs(
-      IconBase,
-      {
-        ref,
-        size,
-        color,
-        strokeWidth,
-        ...props,
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 9v6" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M14 9v6" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Circle, { cx: 12, cy: 12, r: 10 })
-        ]
-      }
-    );
-  }
-);
-PauseCircle.displayName = "PauseCircle";
 var PauseSquare = react.forwardRef(
   ({
     size = 24,
@@ -12141,9 +12114,6 @@ var QrCode = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 5, height: 5, x: 16, y: 3, rx: 1 }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21 16h-3a2 2 0 0 0-2 2v3" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 20v1" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 16z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3.01 12z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 3z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M21.01 12H21" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M16 12h1" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7 12h3a2 2 0 0 0 2-2V7" })
@@ -12500,8 +12470,6 @@ var ScanFace = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3 7V5c0-1.1.9-2 2-2h2M3 17v2c0 1.1.9 2 2 2h2M21 7V5a2 2 0 0 0-2-2h-2m4 14v2a2 2 0 0 1-2 2h-2" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9.01 9z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M15.01 9z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 14c1.17 1.5 4.4 3.62 8 0" })
         ]
       }
@@ -12727,8 +12695,6 @@ var ServerCrash = react.forwardRef(
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7 10H4a2 2 0 0 1-2-2V4c0-1.1.9-2 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-3" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M7 14H4a2 2 0 0 0-2 2v4c0 1.1.9 2 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-3" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.01 6z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.01 18z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m12.5 8-2.45 3.71q-.03.07.04.08h3.81q.07.02.04.08L11 16" })
         ]
       }
@@ -12755,8 +12721,6 @@ var ServerOff = react.forwardRef(
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 2h12a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M10 10H4a2 2 0 0 1-2-2V2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M22 22H4a2 2 0 0 1-2-2v-4c0-1.1.9-2 2-2h10m5.5 0h.5a2 2 0 0 1 2 2" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.01 6z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.01 18z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "m2 2 20 20" })
         ]
       }
@@ -12781,9 +12745,7 @@ var Server = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 20, height: 8, x: 2, y: 2, rx: 2 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 20, height: 8, x: 2, y: 14, rx: 2 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.01 6z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6.01 18z" })
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 20, height: 8, x: 2, y: 14, rx: 2 })
         ]
       }
     );
@@ -13278,7 +13240,7 @@ var SirenOff = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 22h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 22h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 7a5 5 0 0 1 5 5" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17 17v1" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8.43 8.5A5 5 0 0 0 7 12v6" }),
@@ -13310,7 +13272,7 @@ var Siren = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 22h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 22h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17 18v-6a5 5 0 0 0-10 0v6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M3 12H2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M22 12h-1" }),
@@ -13438,7 +13400,7 @@ var Smartphone = react.forwardRef(
     strokeWidth = 2,
     ...props
   }, ref) => {
-    return /* @__PURE__ */ jsxRuntime.jsxs(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       IconBase,
       {
         ref,
@@ -13446,10 +13408,7 @@ var Smartphone = react.forwardRef(
         color,
         strokeWidth,
         ...props,
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 14, height: 20, x: 5, y: 2, rx: 2 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 19z" })
-        ]
+        children: /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 14, height: 20, x: 5, y: 2, rx: 2 })
       }
     );
   }
@@ -13606,8 +13565,6 @@ var Speaker = react.forwardRef(
         ...props,
         children: [
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 16, height: 20, x: 4, y: 2, rx: 2 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 6z" }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 14z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Circle, { cx: 12, cy: 14, r: 4 })
         ]
       }
@@ -13831,7 +13788,7 @@ var SquareChartGantt = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5 21h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5 21h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 8h7" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M8 12h6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M11 16h5" })
@@ -14103,30 +14060,6 @@ var Star = react.forwardRef(
   }
 );
 Star.displayName = "Star";
-var StopCircle = react.forwardRef(
-  ({
-    size = 24,
-    color = "currentColor",
-    strokeWidth = 2,
-    ...props
-  }, ref) => {
-    return /* @__PURE__ */ jsxRuntime.jsxs(
-      IconBase,
-      {
-        ref,
-        size,
-        color,
-        strokeWidth,
-        ...props,
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Circle, { cx: 12, cy: 12, r: 10 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 6, height: 6, x: 9, y: 9, rx: 1 })
-        ]
-      }
-    );
-  }
-);
-StopCircle.displayName = "StopCircle";
 var SunDim = react.forwardRef(
   ({
     size = 24,
@@ -14301,7 +14234,7 @@ var Tablet = react.forwardRef(
     strokeWidth = 2,
     ...props
   }, ref) => {
-    return /* @__PURE__ */ jsxRuntime.jsxs(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       IconBase,
       {
         ref,
@@ -14309,10 +14242,7 @@ var Tablet = react.forwardRef(
         color,
         strokeWidth,
         ...props,
-        children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 16, height: 20, x: 4, y: 2, rx: 2 }),
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 19z" })
-        ]
+        children: /* @__PURE__ */ jsxRuntime.jsx(Svg.Rect, { width: 16, height: 20, x: 4, y: 2, rx: 2 })
       }
     );
   }
@@ -14752,7 +14682,7 @@ var Trophy = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 15a6 6 0 0 1-6-6V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6a6 6 0 0 1-6 6Z" }),
+          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12 15a6 6 0 0 1-6-6V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6a6 6 0 0 1-6 6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M18 4h1.5a2.5 2.5 0 0 1 0 5H18" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M6 4H4.5a2.5 2.5 0 0 0 0 5H6" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M4 22h16" }),
@@ -15514,7 +15444,6 @@ var WifiOff = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 20z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5 13a9.7 9.7 0 0 1 5-2.8" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M17 11.53q1 .6 2 1.47" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 16a5 5 0 0 1 6 0" }),
@@ -15543,7 +15472,6 @@ var Wifi = react.forwardRef(
         strokeWidth,
         ...props,
         children: [
-          /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M12.01 20z" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M5 13c2.06-2.26 7.74-5.43 14 0" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M9 16a5 5 0 0 1 6 0" }),
           /* @__PURE__ */ jsxRuntime.jsx(Svg.Path, { d: "M2 9c2.94-3.02 11.06-7.24 20 0" })
@@ -15813,7 +15741,7 @@ exports.ChevronsUp = ChevronsUp;
 exports.ChevronsUpDown = ChevronsUpDown;
 exports.Cigarette = Cigarette;
 exports.CigaretteOff = CigaretteOff;
-exports.Circle = Circle41;
+exports.Circle = Circle42;
 exports.CircleArrowDown = CircleArrowDown;
 exports.CircleArrowLeft = CircleArrowLeft;
 exports.CircleArrowOutUpLeft = CircleArrowOutUpLeft;
@@ -15846,6 +15774,7 @@ exports.CirclePower = CirclePower;
 exports.CircleQuestionMark = CircleQuestionMark;
 exports.CircleSlash = CircleSlash;
 exports.CircleSlash2 = CircleSlash2;
+exports.CircleStop = CircleStop;
 exports.CircleUser = CircleUser;
 exports.CircleX = CircleX;
 exports.Citrus = Citrus;
@@ -16028,6 +15957,7 @@ exports.Grid3x3 = Grid3x3;
 exports.Grid3x3Plus = Grid3x3Plus;
 exports.Hammer = Hammer;
 exports.Handbag = Handbag;
+exports.HardDrive = HardDrive;
 exports.Hashtag = Hashtag;
 exports.HatGlasses = HatGlasses;
 exports.Headphones = Headphones;
@@ -16118,7 +16048,6 @@ exports.PaintBucket = PaintBucket;
 exports.Paperclip = Paperclip;
 exports.PartyPopper = PartyPopper;
 exports.Pause = Pause;
-exports.PauseCircle = PauseCircle;
 exports.PauseSquare = PauseSquare;
 exports.PcCase = PcCase;
 exports.PenLine = PenLine;
@@ -16221,7 +16150,6 @@ exports.SquareTerminal = SquareTerminal;
 exports.SquareUser = SquareUser;
 exports.SquareX = SquareX;
 exports.Star = Star;
-exports.StopCircle = StopCircle;
 exports.Sun = Sun;
 exports.SunDim = SunDim;
 exports.SunMoon = SunMoon;

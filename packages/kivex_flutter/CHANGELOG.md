@@ -2,6 +2,11 @@
 
 ## All notable changes to this project will be documented in this file.
 
+## 1.6.1
+- Fixed SVG path issues in `cctv`, `cctv-off`, `dna`, `party-popper` and `croissant`.
+- Refreshed and polished SVG assets and registry metadata via `icons:polished-svg` (total remains 608 icons).
+- Updated `homepage` in `pubspec.yaml` to `https://kivexicons.motionmindx.com`.
+
 ## 1.6.0
 - Added 161 new icons.
 - Total icon count increased from 447 to 608
